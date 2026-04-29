@@ -1,4 +1,16 @@
-* {
-    padding: 0px;
-    margin: 0px;
+@import "tailwindcss";
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0;
 }
